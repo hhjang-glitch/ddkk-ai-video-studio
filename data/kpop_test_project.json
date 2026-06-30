@@ -1,0 +1,28 @@
+{
+  "schema": "ddkk-ai-video-studio/test-project/v1",
+  "project": {
+    "title": "리셋 라인",
+    "owner": "DDKK",
+    "target": "YouTube 20-30대, 회당 10분, 총 3화",
+    "format": "실사급 미드폼 웹드라마",
+    "rating": "전체이용가",
+    "genre": "K-pop 성장 드라마 + 안전한 범죄스릴러"
+  },
+  "files": {
+    "series_bible": "data/series_bible.md",
+    "shotlist": "data/shotlist.csv",
+    "assets": "data/assets.csv",
+    "ledger_seed": "data/ledger_seed.csv",
+    "seo_pack": "data/youtube_seo_pack.md",
+    "efficiency_template": "data/efficiency_report_template.md"
+  },
+  "drive": {
+    "folder_name": "DDKK",
+    "recommended_project_path": "DDKK/projects/reset-line"
+  },
+  "automation": {
+    "default_mode": "dry-run",
+    "safe_backend_contract": "data/backend-api-contract.md",
+    "manual_intervention": true
+  }
+}
